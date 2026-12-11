@@ -1,0 +1,36 @@
+{
+  "name": "geo-site-auditor",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js 14-point GEO (Generative Engine Optimization) & AI Crawler readiness auditor CLI.",
+  "type": "module",
+  "bin": {
+    "geo-audit": "./bin/geo-audit.mjs"
+  },
+  "files": [
+    "bin/geo-audit.mjs",
+    "examples/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "geo",
+    "generative-engine-optimization",
+    "llms-txt",
+    "ai-search",
+    "robots-txt",
+    "json-ld",
+    "seo-audit",
+    "cli",
+    "zero-dependencies"
+  ],
+  "homepage": "https://viralplaybooks.com/tools/geo-audit.html?utm_source=github&utm_medium=oss&utm_campaign=geo_site_auditor",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mikaozhao-dot/geo-site-auditor.git"
+  },
+  "license": "MIT",
+  "author": "Playbook Lab (Cortex Systems Limited)"
+}
